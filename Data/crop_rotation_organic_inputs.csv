@@ -1,0 +1,101 @@
+data_status,field_id,village,crop_sequence,legume_in_rotation,manure_or_compost_used,record_date
+SYNTHETIC,SFLD001,Hill village 2,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD002,Hill village 2,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD003,Hill village 3,maize-wheat,no,no,2026-10-15
+SYNTHETIC,SFLD004,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD005,Hill village 3,maize-lentil,yes,no,2026-10-15
+SYNTHETIC,SFLD006,Hill village 1,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD007,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD008,Hill village 1,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD009,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD010,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD011,Hill village 3,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD012,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD013,Hill village 1,maize-black gram,yes,yes,2026-10-15
+SYNTHETIC,SFLD014,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD015,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD016,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD017,Hill village 2,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD018,Hill village 3,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD019,Hill village 3,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD020,Hill village 4,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD021,Hill village 4,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD022,Hill village 1,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD023,Hill village 3,maize-mustard,no,no,2026-10-15
+SYNTHETIC,SFLD024,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD025,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD026,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD027,Hill village 3,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD028,Hill village 2,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD029,Hill village 3,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD030,Hill village 3,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD031,Hill village 2,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD032,Hill village 4,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD033,Hill village 2,maize-soybean+millet,yes,no,2026-10-15
+SYNTHETIC,SFLD034,Hill village 1,maize-black gram,yes,yes,2026-10-15
+SYNTHETIC,SFLD035,Hill village 1,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD036,Hill village 4,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD037,Hill village 3,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD038,Hill village 3,maize-mustard,no,no,2026-10-15
+SYNTHETIC,SFLD039,Hill village 1,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD040,Hill village 2,maize-black gram,yes,yes,2026-10-15
+SYNTHETIC,SFLD041,Hill village 3,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD042,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD043,Hill village 4,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD044,Hill village 4,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD045,Hill village 3,maize-black gram,yes,no,2026-10-15
+SYNTHETIC,SFLD046,Hill village 3,maize-black gram,yes,no,2026-10-15
+SYNTHETIC,SFLD047,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD048,Hill village 3,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD049,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD050,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD051,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD052,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD053,Hill village 2,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD054,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD055,Hill village 2,maize-lentil,yes,no,2026-10-15
+SYNTHETIC,SFLD056,Hill village 1,maize-black gram,yes,yes,2026-10-15
+SYNTHETIC,SFLD057,Hill village 1,maize-black gram,yes,no,2026-10-15
+SYNTHETIC,SFLD058,Hill village 3,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD059,Hill village 3,maize-black gram,yes,no,2026-10-15
+SYNTHETIC,SFLD060,Hill village 2,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD061,Hill village 4,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD062,Hill village 3,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD063,Hill village 2,maize-wheat,no,no,2026-10-15
+SYNTHETIC,SFLD064,Hill village 1,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD065,Hill village 3,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD066,Hill village 2,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD067,Hill village 2,maize-mustard,no,no,2026-10-15
+SYNTHETIC,SFLD068,Hill village 1,maize-black gram,yes,no,2026-10-15
+SYNTHETIC,SFLD069,Hill village 2,maize-mustard,no,no,2026-10-15
+SYNTHETIC,SFLD070,Hill village 4,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD071,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD072,Hill village 4,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD073,Hill village 4,maize-black gram,yes,yes,2026-10-15
+SYNTHETIC,SFLD074,Hill village 1,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD075,Hill village 4,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD076,Hill village 1,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD077,Hill village 4,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD078,Hill village 4,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD079,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD080,Hill village 2,maize-black gram,yes,yes,2026-10-15
+SYNTHETIC,SFLD081,Hill village 1,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD082,Hill village 1,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD083,Hill village 3,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD084,Hill village 1,maize-wheat,no,no,2026-10-15
+SYNTHETIC,SFLD085,Hill village 1,maize-soybean+millet,yes,yes,2026-10-15
+SYNTHETIC,SFLD086,Hill village 3,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD087,Hill village 1,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD088,Hill village 1,maize-lentil,yes,no,2026-10-15
+SYNTHETIC,SFLD089,Hill village 4,maize-mustard,no,no,2026-10-15
+SYNTHETIC,SFLD090,Hill village 4,maize-wheat,no,no,2026-10-15
+SYNTHETIC,SFLD091,Hill village 2,maize-wheat,no,no,2026-10-15
+SYNTHETIC,SFLD092,Hill village 2,maize-wheat,no,yes,2026-10-15
+SYNTHETIC,SFLD093,Hill village 3,maize-lentil,yes,yes,2026-10-15
+SYNTHETIC,SFLD094,Hill village 3,maize-mustard,no,no,2026-10-15
+SYNTHETIC,SFLD095,Hill village 1,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD096,Hill village 2,maize-fallow,no,no,2026-10-15
+SYNTHETIC,SFLD097,Hill village 3,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD098,Hill village 4,maize-fallow,no,yes,2026-10-15
+SYNTHETIC,SFLD099,Hill village 4,maize-mustard,no,yes,2026-10-15
+SYNTHETIC,SFLD100,Hill village 1,maize-fallow,no,yes,2026-10-15
