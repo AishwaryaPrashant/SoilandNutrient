@@ -1,0 +1,101 @@
+data_status,farmer_id,village,soil_ever_tested,received_training,knows_purpose_of_pH_test,can_name_NPK,main_advice_source
+SYNTHETIC,SF001,Hill village 2,no,yes,no,no,agrovet
+SYNTHETIC,SF002,Hill village 2,no,no,no,yes,other farmers
+SYNTHETIC,SF003,Hill village 3,no,yes,no,partly,agrovet
+SYNTHETIC,SF004,Hill village 3,no,yes,no,yes,other farmers
+SYNTHETIC,SF005,Hill village 3,yes,no,yes,no,radio
+SYNTHETIC,SF006,Hill village 1,yes,no,no,partly,municipal agriculture section
+SYNTHETIC,SF007,Hill village 3,no,no,no,partly,none
+SYNTHETIC,SF008,Hill village 1,no,no,yes,partly,other farmers
+SYNTHETIC,SF009,Hill village 3,no,no,no,no,agrovet
+SYNTHETIC,SF010,Hill village 1,no,yes,yes,partly,agrovet
+SYNTHETIC,SF011,Hill village 3,no,no,yes,partly,other farmers
+SYNTHETIC,SF012,Hill village 1,no,yes,no,partly,agrovet
+SYNTHETIC,SF013,Hill village 1,no,no,yes,no,agrovet
+SYNTHETIC,SF014,Hill village 1,no,yes,no,yes,other farmers
+SYNTHETIC,SF015,Hill village 1,no,no,no,partly,agrovet
+SYNTHETIC,SF016,Hill village 1,no,no,yes,yes,agrovet
+SYNTHETIC,SF017,Hill village 2,no,yes,yes,no,other farmers
+SYNTHETIC,SF018,Hill village 3,no,no,no,yes,municipal agriculture section
+SYNTHETIC,SF019,Hill village 3,yes,yes,yes,partly,agrovet
+SYNTHETIC,SF020,Hill village 4,no,no,no,partly,other farmers
+SYNTHETIC,SF021,Hill village 4,no,no,yes,partly,other farmers
+SYNTHETIC,SF022,Hill village 1,no,yes,no,no,agrovet
+SYNTHETIC,SF023,Hill village 3,no,no,no,no,other farmers
+SYNTHETIC,SF024,Hill village 3,no,no,no,partly,other farmers
+SYNTHETIC,SF025,Hill village 1,no,yes,no,partly,other farmers
+SYNTHETIC,SF026,Hill village 1,no,no,no,yes,other farmers
+SYNTHETIC,SF027,Hill village 3,no,yes,no,partly,other farmers
+SYNTHETIC,SF028,Hill village 2,no,yes,yes,yes,other farmers
+SYNTHETIC,SF029,Hill village 3,no,no,yes,yes,other farmers
+SYNTHETIC,SF030,Hill village 3,no,yes,yes,no,none
+SYNTHETIC,SF031,Hill village 2,no,no,no,partly,Agriculture Knowledge Centre
+SYNTHETIC,SF032,Hill village 4,no,no,no,partly,other farmers
+SYNTHETIC,SF033,Hill village 2,no,no,no,yes,none
+SYNTHETIC,SF034,Hill village 1,yes,no,no,no,other farmers
+SYNTHETIC,SF035,Hill village 1,no,yes,no,no,agrovet
+SYNTHETIC,SF036,Hill village 4,no,yes,no,yes,other farmers
+SYNTHETIC,SF037,Hill village 3,no,yes,no,partly,agrovet
+SYNTHETIC,SF038,Hill village 3,no,no,yes,yes,none
+SYNTHETIC,SF039,Hill village 1,no,yes,no,partly,other farmers
+SYNTHETIC,SF040,Hill village 2,no,no,no,yes,other farmers
+SYNTHETIC,SF041,Hill village 3,no,no,yes,yes,agrovet
+SYNTHETIC,SF042,Hill village 3,no,no,yes,no,other farmers
+SYNTHETIC,SF043,Hill village 4,no,yes,yes,no,Agriculture Knowledge Centre
+SYNTHETIC,SF044,Hill village 4,no,no,no,yes,municipal agriculture section
+SYNTHETIC,SF045,Hill village 3,no,no,yes,no,Agriculture Knowledge Centre
+SYNTHETIC,SF046,Hill village 3,no,no,no,partly,agrovet
+SYNTHETIC,SF047,Hill village 3,no,no,no,no,other farmers
+SYNTHETIC,SF048,Hill village 3,no,no,yes,partly,other farmers
+SYNTHETIC,SF049,Hill village 1,no,no,yes,partly,agrovet
+SYNTHETIC,SF050,Hill village 1,no,no,no,no,agrovet
+SYNTHETIC,SF051,Hill village 1,no,no,no,yes,municipal agriculture section
+SYNTHETIC,SF052,Hill village 1,no,yes,no,partly,agrovet
+SYNTHETIC,SF053,Hill village 2,yes,yes,no,yes,none
+SYNTHETIC,SF054,Hill village 1,no,no,yes,yes,none
+SYNTHETIC,SF055,Hill village 2,no,no,no,no,none
+SYNTHETIC,SF056,Hill village 1,no,no,no,no,agrovet
+SYNTHETIC,SF057,Hill village 1,no,yes,no,partly,Agriculture Knowledge Centre
+SYNTHETIC,SF058,Hill village 3,no,no,no,yes,other farmers
+SYNTHETIC,SF059,Hill village 3,no,yes,no,no,agrovet
+SYNTHETIC,SF060,Hill village 2,no,yes,no,partly,agrovet
+SYNTHETIC,SF061,Hill village 4,no,no,no,yes,agrovet
+SYNTHETIC,SF062,Hill village 3,no,no,no,partly,other farmers
+SYNTHETIC,SF063,Hill village 2,no,no,no,yes,Agriculture Knowledge Centre
+SYNTHETIC,SF064,Hill village 1,yes,yes,no,no,municipal agriculture section
+SYNTHETIC,SF065,Hill village 3,no,no,no,partly,agrovet
+SYNTHETIC,SF066,Hill village 2,no,no,yes,partly,other farmers
+SYNTHETIC,SF067,Hill village 2,no,no,no,yes,none
+SYNTHETIC,SF068,Hill village 1,no,yes,no,no,other farmers
+SYNTHETIC,SF069,Hill village 2,no,no,yes,yes,none
+SYNTHETIC,SF070,Hill village 4,no,no,no,partly,agrovet
+SYNTHETIC,SF071,Hill village 3,no,no,yes,yes,other farmers
+SYNTHETIC,SF072,Hill village 4,no,no,yes,yes,agrovet
+SYNTHETIC,SF073,Hill village 4,no,no,no,partly,agrovet
+SYNTHETIC,SF074,Hill village 1,no,no,no,no,agrovet
+SYNTHETIC,SF075,Hill village 4,yes,no,no,partly,agrovet
+SYNTHETIC,SF076,Hill village 1,no,no,no,partly,agrovet
+SYNTHETIC,SF077,Hill village 4,no,yes,no,yes,agrovet
+SYNTHETIC,SF078,Hill village 4,no,no,yes,no,agrovet
+SYNTHETIC,SF079,Hill village 1,no,no,no,partly,agrovet
+SYNTHETIC,SF080,Hill village 2,no,no,yes,no,other farmers
+SYNTHETIC,SF081,Hill village 1,no,yes,yes,partly,other farmers
+SYNTHETIC,SF082,Hill village 1,no,no,no,partly,Agriculture Knowledge Centre
+SYNTHETIC,SF083,Hill village 3,no,yes,no,yes,municipal agriculture section
+SYNTHETIC,SF084,Hill village 1,no,yes,no,no,other farmers
+SYNTHETIC,SF085,Hill village 1,yes,no,no,no,other farmers
+SYNTHETIC,SF086,Hill village 3,no,no,no,no,none
+SYNTHETIC,SF087,Hill village 1,no,no,no,no,other farmers
+SYNTHETIC,SF088,Hill village 1,no,yes,no,yes,agrovet
+SYNTHETIC,SF089,Hill village 4,no,no,yes,partly,none
+SYNTHETIC,SF090,Hill village 4,no,yes,yes,no,other farmers
+SYNTHETIC,SF091,Hill village 2,no,no,yes,no,other farmers
+SYNTHETIC,SF092,Hill village 2,yes,no,no,no,other farmers
+SYNTHETIC,SF093,Hill village 3,yes,no,no,yes,municipal agriculture section
+SYNTHETIC,SF094,Hill village 3,yes,no,yes,no,other farmers
+SYNTHETIC,SF095,Hill village 1,no,yes,yes,yes,other farmers
+SYNTHETIC,SF096,Hill village 2,no,no,no,no,none
+SYNTHETIC,SF097,Hill village 3,no,no,no,partly,municipal agriculture section
+SYNTHETIC,SF098,Hill village 4,no,yes,yes,no,other farmers
+SYNTHETIC,SF099,Hill village 4,yes,no,yes,yes,other farmers
+SYNTHETIC,SF100,Hill village 1,no,no,no,no,agrovet

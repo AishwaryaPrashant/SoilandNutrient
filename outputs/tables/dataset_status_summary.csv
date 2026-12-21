@@ -1,0 +1,9 @@
+dataset,number_of_records,data_status
+Soil test results,60,SYNTHETIC
+Fertilizer and manure,311,SYNTHETIC
+Maize yield,100,SYNTHETIC
+Farm information,100,SYNTHETIC
+Soil conservation,100,SYNTHETIC
+Crop rotation,100,SYNTHETIC
+Farmer knowledge,100,SYNTHETIC
+Management costs,310,SYNTHETIC
