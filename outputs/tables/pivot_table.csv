@@ -1,0 +1,15 @@
+,,,mean,count
+,,,yield_t_ha,yield_t_ha
+slope,manure_used,legume_rotation,,
+Gentle,No,No,2.366,5
+Gentle,No,Yes,3.45,1
+Gentle,Yes,No,3.3485714285714283,7
+Gentle,Yes,Yes,2.8971428571428572,7
+Moderate,No,No,2.7359999999999998,5
+Moderate,No,Yes,2.3449999999999998,2
+Moderate,Yes,No,2.6933333333333334,12
+Moderate,Yes,Yes,2.9516666666666667,6
+Steep,No,No,2.354,5
+Steep,No,Yes,2.35,2
+Steep,Yes,No,2.5933333333333333,6
+Steep,Yes,Yes,2.745,2
